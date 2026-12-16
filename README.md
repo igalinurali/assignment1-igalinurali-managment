@@ -70,7 +70,7 @@ Requires JDK 8 or newer.
 
 Program output:
 
-![Program output](<img width="1805" height="852" alt="Снимок экрана 2026-12-16 214459" src="https://github.com/user-attachments/assets/7e0cb701-f712-4892-a744-9689cc936ba2" />
+![Program output](output.png
 )
 
 ### Sample output (text)
